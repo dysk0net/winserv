@@ -1,0 +1,35 @@
+{
+  "name": "winserv-exam-lab",
+  "version": "0.1.0",
+  "description": "Offline Windows SK0-005 practice exam lab",
+  "main": "main.js",
+  "author": "byte",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win portable --x64 --publish never",
+    "check": "node scripts/validate.cjs"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "net.dysk0.winserv",
+    "productName": "ServerPlus Exam Lab",
+    "files": [
+      "main.js",
+      "index.html",
+      "styles.css",
+      "app.js",
+      "questions.js",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "artifactName": "ServerPlus-Exam-Lab-${version}-${arch}.${ext}"
+    }
+  }
+}
